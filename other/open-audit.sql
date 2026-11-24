@@ -1268,7 +1268,7 @@ INSERT INTO `configuration` VALUES (45,'create_change_log_variable','n','bool','
 INSERT INTO `configuration` VALUES (46,'create_change_log_video','y','bool','y','system','2000-01-01 00:00:00','Should Open-AudIT create an entry in the change log table if a change is detected in the video table.');
 INSERT INTO `configuration` VALUES (47,'create_change_log_vm','y','bool','y','system','2000-01-01 00:00:00','Should Open-AudIT create an entry in the change log table if a change is detected in the vm table.');
 INSERT INTO `configuration` VALUES (48,'create_change_log_windows','y','bool','y','system','2000-01-01 00:00:00','Should Open-AudIT create an entry in the change log table if a change is detected in the windows table.');
-INSERT INTO `configuration` VALUES (50,'decrypt_credentials','y','bool','y','system','2000-01-01 00:00:00','When we display or export credentials, should we decrypt them.');
+INSERT INTO `configuration` VALUES (50,'decrypt_credentials','n','bool','y','system','2000-01-01 00:00:00','When we display or export credentials, should we decrypt them.');
 INSERT INTO `configuration` VALUES (51,'default_network_address','','text','y','system','2000-01-01 00:00:00','The URL used by external devices to talk to Open-AudIT.');
 INSERT INTO `configuration` VALUES (52,'delete_noncurrent','n','bool','y','system','2000-01-01 00:00:00','Should we delete all non-current data.');
 INSERT INTO `configuration` VALUES (53,'delete_noncurrent_arp','y','bool','y','system','2000-01-01 00:00:00','Should we delete non-current arp data.');
